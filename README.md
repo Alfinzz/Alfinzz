@@ -14,47 +14,42 @@
 
 ## About me
 
-<img src="assets/pixel-robot.png" align="right" width="150" alt="Indigo pixel robot holding a circuit board" />
-
-| | |
-| --- | --- |
-| 🎓 **Education** | Universitas Teknologi Yogyakarta |
-| 💻 **I build** | Web apps, mobile apps, and REST APIs |
-| 🔌 **I work with** | ESP32 devices and IoT dashboards |
-| 🤝 **I collaborate on** | Health, education, and disaster-readiness software |
-
-<br clear="right" />
+<table width="100%">
+  <tr>
+    <td width="74%" valign="middle">
+      🎓 <strong>Education</strong> · Universitas Teknologi Yogyakarta<br />
+      💻 <strong>Development</strong> · Web, mobile, and REST APIs<br />
+      🔌 <strong>Hardware</strong> · ESP32 and IoT dashboards<br />
+      🤝 <strong>Collaboration</strong> · Health, education, and disaster readiness
+    </td>
+    <td width="26%" align="center" valign="middle">
+      <img src="assets/pixel-robot.png" width="105" alt="Indigo pixel robot holding a circuit board" />
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## GitHub activity
 
+<table width="100%">
+  <tr>
+    <td width="58%" valign="middle">
+      <a href="https://github.com/Alfinzz#contributions-calendar">
+        <img src="assets/github-overview.png" width="100%" alt="90-day GitHub snapshot with 41 public commit contributions, 17 active days, and 5 public repositories" />
+      </a>
+    </td>
+    <td width="42%" align="center" valign="middle">
+      <img src="assets/alfin-character.png" width="239" alt="Original full-body anime illustration of an electronics developer in a charcoal coat" />
+    </td>
+  </tr>
+</table>
+
 <p align="center">
   <a href="https://github.com/Alfinzz#contributions-calendar">
-    <img src="assets/github-activity.png" width="100%" alt="Public GitHub activity from 4 September to 2 December 2026: 41 commit contributions over 17 active days across 5 public repositories" />
+    <img src="assets/github-activity.png" width="100%" alt="Daily public commit contributions from 4 September to 2 December 2026" />
   </a>
 </p>
-
----
-
-## Selected projects
-
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [Smart Pet Feeder](https://github.com/Alfinzz/smart-pet-feeder) | Monitors pets and controls feeding and water dispensing from a mobile app. | Go, Flutter, PostgreSQL, ESP32 |
-| [JSONL Tools](https://github.com/Alfinzz/jsonl-tools) | Validates, previews, and converts JSON Lines files from the command line. | JavaScript, Node.js |
-| Hospital Management · [Backend](https://github.com/Alfinzz/managemen_hospital) · [Frontend](https://github.com/Alfinzz/Tampilan_hospitalmanagement) | A hospital-management web application with a Laravel backend and a React frontend. | PHP, Laravel, React, TypeScript |
-
-## Collaborations
-
-| Project | My contributions |
-| --- | --- |
-| [PERMATA](https://github.com/airlanggapradana/permata-apps-new) | Built disaster-readiness games and branching roleplay stories, with offline play and progress syncing. |
-| [KINDO](https://github.com/airlanggapradana/kindo) | Worked on Firebase sign-in, Google account linking, and access controls for child screening records. |
-| [MoveWall AI](https://github.com/airlanggapradana/movewall_ai) | Improved admin workflows, email notifications, and backend deployment for a computer-vision telerehabilitation platform. |
-| [RABA](https://github.com/airlanggapradana/RABA) | Improved ESP32 integration and app theming for an audio-based learning platform. |
-| [LinkShrink](https://github.com/Alfinzz/linkshrink) | Built a URL shortener with a teammate using React, Express, Prisma, and a Neon PostgreSQL database. |
-| [InsightMind](https://github.com/rizqhuldwi/insightmind_app) | Added mood tracking, charts, and light and dark themes to a Flutter app. |
 
 ---
 
@@ -92,3 +87,24 @@
 </table>
 
 <p align="center"><sub>Also working with ESP32, SQL, and Cloud Firestore.</sub></p>
+
+---
+
+## Selected projects
+
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [Smart Pet Feeder](https://github.com/Alfinzz/smart-pet-feeder) | Monitors pets and controls feeding and water dispensing from a mobile app. | Go, Flutter, PostgreSQL, ESP32 |
+| [JSONL Tools](https://github.com/Alfinzz/jsonl-tools) | Validates, previews, and converts JSON Lines files from the command line. | JavaScript, Node.js |
+| Hospital Management · [Backend](https://github.com/Alfinzz/managemen_hospital) · [Frontend](https://github.com/Alfinzz/Tampilan_hospitalmanagement) | A hospital-management web application with a Laravel backend and a React frontend. | PHP, Laravel, React, TypeScript |
+
+## Collaborations
+
+| Project | My contributions |
+| --- | --- |
+| [PERMATA](https://github.com/airlanggapradana/permata-apps-new) | Built disaster-readiness games and branching roleplay stories, with offline play and progress syncing. |
+| [KINDO](https://github.com/airlanggapradana/kindo) | Worked on Firebase sign-in, Google account linking, and access controls for child screening records. |
+| [MoveWall AI](https://github.com/airlanggapradana/movewall_ai) | Improved admin workflows, email notifications, and backend deployment for a computer-vision telerehabilitation platform. |
+| [RABA](https://github.com/airlanggapradana/RABA) | Improved ESP32 integration and app theming for an audio-based learning platform. |
+| [LinkShrink](https://github.com/Alfinzz/linkshrink) | Built a URL shortener with a teammate using React, Express, Prisma, and a Neon PostgreSQL database. |
+| [InsightMind](https://github.com/rizqhuldwi/insightmind_app) | Added mood tracking, charts, and light and dark themes to a Flutter app. |
