@@ -1,8 +1,43 @@
-# Hi, I'm Alfin 👋
+<p align="center">
+  <img src="assets/yogyakarta-banner.png" width="100%" alt="Anime-inspired rooftop electronics workshop in Yogyakarta at night" />
+</p>
 
-I'm a student at **Universitas Teknologi Yogyakarta**. I build web and mobile apps, design REST APIs, and work with ESP32 devices. My projects range from command-line tools and IoT systems to educational and health applications.
+<h1 align="center">Hi, I'm Alfin 👋</h1>
 
-## Projects
+<p align="center">
+  <a href="#selected-projects">Projects</a> &nbsp;·&nbsp;
+  <a href="#github-activity">Activity</a> &nbsp;·&nbsp;
+  <a href="#languages-frameworks-and-tools">Tech stack</a>
+</p>
+
+---
+
+## About me
+
+<img src="assets/pixel-robot.png" align="right" width="150" alt="Indigo pixel robot holding a circuit board" />
+
+| | |
+| --- | --- |
+| 🎓 **Education** | Universitas Teknologi Yogyakarta |
+| 💻 **I build** | Web apps, mobile apps, and REST APIs |
+| 🔌 **I work with** | ESP32 devices and IoT dashboards |
+| 🤝 **I collaborate on** | Health, education, and disaster-readiness software |
+
+<br clear="right" />
+
+---
+
+## GitHub activity
+
+<p align="center">
+  <a href="https://github.com/Alfinzz#contributions-calendar">
+    <img src="assets/github-activity.png" width="100%" alt="Public GitHub activity from 4 September to 2 December 2026: 41 commit contributions over 17 active days across 5 public repositories" />
+  </a>
+</p>
+
+---
+
+## Selected projects
 
 | Project | What it does | Stack |
 | --- | --- | --- |
@@ -21,11 +56,39 @@ I'm a student at **Universitas Teknologi Yogyakarta**. I build web and mobile ap
 | [LinkShrink](https://github.com/Alfinzz/linkshrink) | Built a URL shortener with a teammate using React, Express, Prisma, and a Neon PostgreSQL database. |
 | [InsightMind](https://github.com/rizqhuldwi/insightmind_app) | Added mood tracking, charts, and light and dark themes to a Flutter app. |
 
-## Languages and tools
+---
 
-| Area | Technologies I use |
-| --- | --- |
-| Programming | TypeScript, JavaScript, Go, Dart, Python, PHP, C++ |
-| Web and mobile | React, Next.js, Flutter, HTML, CSS |
-| Backend and data | Node.js, Express, Laravel, Prisma, Firebase Auth, Cloud Firestore, PostgreSQL, SQL |
-| IoT and development | ESP32, Docker, Git, GitHub |
+## Languages, frameworks, and tools
+
+<table align="center">
+  <tr>
+    <td align="center" width="94"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/typescript/typescript-original.svg" width="34" alt="" /><br /><sub>TypeScript</sub></td>
+    <td align="center" width="94"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/javascript/javascript-original.svg" width="34" alt="" /><br /><sub>JavaScript</sub></td>
+    <td align="center" width="94"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/go/go-original-wordmark.svg" width="34" alt="" /><br /><sub>Go</sub></td>
+    <td align="center" width="94"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/dart/dart-original.svg" width="34" alt="" /><br /><sub>Dart</sub></td>
+    <td align="center" width="94"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" width="34" alt="" /><br /><sub>Python</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/php/php-original.svg" width="34" alt="" /><br /><sub>PHP</sub></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/cplusplus/cplusplus-original.svg" width="34" alt="" /><br /><sub>C++</sub></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/react/react-original.svg" width="34" alt="" /><br /><sub>React</sub></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nextjs/nextjs-original.svg" width="34" alt="" /><br /><sub>Next.js</sub></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/flutter/flutter-original.svg" width="34" alt="" /><br /><sub>Flutter</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nodejs/nodejs-original.svg" width="34" alt="" /><br /><sub>Node.js</sub></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/express/express-original.svg" width="34" alt="" /><br /><sub>Express</sub></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/laravel/laravel-original.svg" width="34" alt="" /><br /><sub>Laravel</sub></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/prisma/prisma-original.svg" width="34" alt="" /><br /><sub>Prisma</sub></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/firebase/firebase-original.svg" width="34" alt="" /><br /><sub>Firebase</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postgresql/postgresql-original.svg" width="34" alt="" /><br /><sub>PostgreSQL</sub></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/docker/docker-original.svg" width="34" alt="" /><br /><sub>Docker</sub></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg" width="34" alt="" /><br /><sub>Git</sub></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/html5/html5-original.svg" width="34" alt="" /><br /><sub>HTML</sub></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/css3/css3-original.svg" width="34" alt="" /><br /><sub>CSS</sub></td>
+  </tr>
+</table>
+
+<p align="center"><sub>Also working with ESP32, SQL, and Cloud Firestore.</sub></p>
