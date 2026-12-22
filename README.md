@@ -17,10 +17,12 @@
 </p>
 
 <p>
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/pixel-robot.png" />
-    <img align="right" src="assets/pixel-robot-motion.webp" width="90" alt="Pixel robot holding a glowing circuit board" />
-  </picture>
+  <a href="https://tenor.com/view/mobile-suit-gundam-rx78gundam-glowing-eyes-robot-anime-gif-17779581">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/gundam-rx78-2-still.jpg" />
+      <img align="right" src="https://media1.tenor.com/m/HiJX_S2qq9cAAAAd/mobile-suit-gundam-rx78gundam.gif" width="128" alt="RX-78-2 Gundam with glowing eyes" />
+    </picture>
+  </a>
   I study at <strong>Universitas Teknologi Yogyakarta</strong>. I build apps that connect to hardware and collaborate on software for healthcare, education, and disaster preparedness.
 </p>
 <br clear="right" />
