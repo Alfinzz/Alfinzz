@@ -70,6 +70,6 @@ A hospital management web app with a REST API.<br />
 </p>
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/Alfinzz/Alfinzz/main/assets/github-contribution-snapshot-motion.webp?replay=1">Replay animation ↗</a> &nbsp;·&nbsp;
-  <a href="https://github.com/Alfinzz#js-contribution-activity-description">Live contribution calendar →</a>
+  <a href="https://raw.githubusercontent.com/Alfinzz/Alfinzz/main/assets/github-contribution-snapshot-motion.webp?replay=1">Replay animation</a> &nbsp;·&nbsp;
+  <a href="https://github.com/Alfinzz#js-contribution-activity-description">Live calendar</a>
 </p>
