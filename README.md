@@ -113,7 +113,10 @@ A hospital management web app with a REST API.<br />
 </p>
 
 <p align="center">
-  <img src="assets/tugu-jogja-footer.webp" width="760" loading="lazy" alt="Night silhouette of Tugu Jogja and the Yogyakarta skyline" />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/tugu-jogja-footer.webp" />
+    <img src="assets/tugu-jogja-footer.gif" width="760" loading="lazy" alt="Tugu Jogja at night with drifting mist and glowing city windows" />
+  </picture>
 </p>
 
 <p align="center"><a href="#top">Back to top ↑</a></p>
