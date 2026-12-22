@@ -16,7 +16,14 @@
   <a href="#github-activity">Activity</a>
 </p>
 
-I study at **Universitas Teknologi Yogyakarta**. I build apps that connect to hardware and collaborate on software for healthcare, education, and disaster preparedness.
+<p>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/pixel-robot.png" />
+    <img align="right" src="assets/pixel-robot-motion.webp" width="90" alt="Pixel robot holding a glowing circuit board" />
+  </picture>
+  I study at <strong>Universitas Teknologi Yogyakarta</strong>. I build apps that connect to hardware and collaborate on software for healthcare, education, and disaster preparedness.
+</p>
+<br clear="right" />
 
 ## Featured projects
 
