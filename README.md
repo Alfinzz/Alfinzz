@@ -53,4 +53,4 @@ I study at **Universitas Teknologi Yogyakarta**. I build apps that connect to ha
   <img src="assets/github-contribution-snapshot-motion.webp" width="760" loading="lazy" alt="Public contribution snapshot for 24 September to 22 December 2026. GitHub shows 57 contributions across 22 active days, with a peak of 14 on 2 December. A daily heatmap and weekly chart show when the contributions occurred." />
 </picture>
 
-[View the live contribution calendar →](https://github.com/Alfinzz#contributions-calendar)
+[Replay snapshot animation ↗](https://raw.githubusercontent.com/Alfinzz/Alfinzz/main/assets/github-contribution-snapshot-motion.webp?replay=1) · [View the live contribution calendar →](https://github.com/Alfinzz#contributions-calendar)
