@@ -48,11 +48,9 @@ I study at **Universitas Teknologi Yogyakarta**. I build apps that connect to ha
 
 ## GitHub activity
 
-[View my contribution calendar →](https://github.com/Alfinzz#contributions-calendar)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/github-contribution-snapshot.png" />
+  <img src="assets/github-contribution-snapshot-motion.webp" width="760" loading="lazy" alt="Public contribution snapshot for 24 September to 22 December 2026. GitHub shows 57 contributions across 22 active days, with a peak of 14 on 2 December. A daily heatmap and weekly chart show when the contributions occurred." />
+</picture>
 
-<details>
-  <summary>Public contribution snapshot · 4 Sep–2 Dec 2026</summary>
-  <br />
-  <img src="assets/github-overview.png" width="420" alt="Snapshot showing 41 public commit contributions, 17 active days, and 5 public repositories" />
-  <img src="assets/github-activity.png" width="100%" alt="Daily public commit contributions from 4 September to 2 December 2026" />
-</details>
+[View the live contribution calendar →](https://github.com/Alfinzz#contributions-calendar)
