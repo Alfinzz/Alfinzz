@@ -5,7 +5,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/yogyakarta-banner.png" />
-    <img src="assets/yogyakarta-banner-motion.webp" width="100%" alt="An electronics workbench overlooking Yogyakarta on a rainy night" />
+    <img src="assets/yogyakarta-banner.gif" width="100%" alt="An electronics workbench overlooking Yogyakarta on a rainy night" />
   </picture>
 </p>
 
