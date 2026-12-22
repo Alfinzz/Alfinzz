@@ -112,11 +112,15 @@ A hospital management web app with a REST API.<br />
   <a href="https://github.com/Alfinzz#js-contribution-activity-description">Live calendar</a>
 </p>
 
+<a name="tugu-jogja-footer"></a>
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/tugu-jogja-footer.webp" />
-    <img src="assets/tugu-jogja-footer.gif" width="760" loading="lazy" alt="Tugu Jogja at night with drifting mist and glowing city windows" />
+    <img src="assets/tugu-jogja-night.gif" width="760" alt="Tugu Jogja at night with a shooting star and glowing city windows" />
   </picture>
 </p>
 
-<p align="center"><a href="#top">Back to top ↑</a></p>
+<p align="center">
+  <a href="https://raw.githubusercontent.com/Alfinzz/Alfinzz/main/assets/tugu-jogja-night.gif">Play footer GIF</a> &nbsp;·&nbsp;
+  <a href="#top">Back to top ↑</a>
+</p>
