@@ -19,8 +19,8 @@
 <p>
   <a href="https://tenor.com/view/mobile-suit-gundam-rx78gundam-glowing-eyes-robot-anime-gif-17779581">
     <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="assets/gundam-rx78-2-still.jpg" />
-      <img align="right" src="https://media1.tenor.com/m/HiJX_S2qq9cAAAAd/mobile-suit-gundam-rx78gundam.gif" width="96" alt="RX-78-2 Gundam with glowing eyes" />
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/gundam-rx78-2-framed.png" />
+      <img align="right" src="assets/gundam-rx78-2-framed.gif" width="112" alt="RX-78-2 Gundam with glowing eyes" />
     </picture>
   </a>
   I study at <strong>Universitas Teknologi Yogyakarta</strong>.<br />
@@ -55,10 +55,48 @@ A hospital management web app with a REST API.<br />
 
 ## Tech stack
 
-- **Web & mobile** · TypeScript, JavaScript, React, Next.js, HTML, CSS, Dart, Flutter
-- **Backend** · Go, Node.js, Express, PHP, Laravel, Python
-- **Data** · SQL, PostgreSQL, Prisma, Firebase, Cloud Firestore
-- **Hardware & tooling** · ESP32, C++, Docker, Git
+### Web & Mobile
+
+<p>
+  <img src="assets/tech-stack/typescript.png" width="107" height="34" alt="TypeScript" />
+  <img src="assets/tech-stack/dart.png" width="71" height="34" alt="Dart" />
+  <img src="assets/tech-stack/javascript.png" width="104" height="34" alt="JavaScript" />
+  <img src="assets/tech-stack/react.png" width="78" height="34" alt="React" />
+  <img src="assets/tech-stack/nextjs.png" width="86" height="34" alt="Next.js" />
+  <img src="assets/tech-stack/flutter.png" width="84" height="34" alt="Flutter" />
+  <img src="assets/tech-stack/html5.png" width="81" height="34" alt="HTML" />
+  <img src="assets/tech-stack/css3.png" width="68" height="34" alt="CSS" />
+</p>
+
+### Backend
+
+<p>
+  <img src="assets/tech-stack/go.png" width="62" height="34" alt="Go" />
+  <img src="assets/tech-stack/nodejs.png" width="90" height="34" alt="Node.js" />
+  <img src="assets/tech-stack/express.png" width="89" height="34" alt="Express" />
+  <img src="assets/tech-stack/php.png" width="70" height="34" alt="PHP" />
+  <img src="assets/tech-stack/laravel.png" width="87" height="34" alt="Laravel" />
+  <img src="assets/tech-stack/python.png" width="87" height="34" alt="Python" />
+</p>
+
+### Database & Cloud
+
+<p>
+  <img src="assets/tech-stack/sql.png" width="69" height="34" alt="SQL" />
+  <img src="assets/tech-stack/postgresql.png" width="113" height="34" alt="PostgreSQL" />
+  <img src="assets/tech-stack/prisma.png" width="85" height="34" alt="Prisma" />
+  <img src="assets/tech-stack/firebase.png" width="94" height="34" alt="Firebase" />
+  <img src="assets/tech-stack/firestore.png" width="135" height="34" alt="Cloud Firestore" />
+</p>
+
+### Hardware & Tools
+
+<p>
+  <img src="assets/tech-stack/esp32.png" width="81" height="34" alt="ESP32" />
+  <img src="assets/tech-stack/cplusplus.png" width="72" height="34" alt="C++" />
+  <img src="assets/tech-stack/docker.png" width="87" height="34" alt="Docker" />
+  <img src="assets/tech-stack/git.png" width="63" height="34" alt="Git" />
+</p>
 
 ## GitHub activity
 
@@ -73,3 +111,9 @@ A hospital management web app with a REST API.<br />
   <a href="https://raw.githubusercontent.com/Alfinzz/Alfinzz/main/assets/github-contribution-snapshot-motion.webp?replay=1">Replay animation</a> &nbsp;·&nbsp;
   <a href="https://github.com/Alfinzz#js-contribution-activity-description">Live calendar</a>
 </p>
+
+<p align="center">
+  <img src="assets/tugu-jogja-footer.webp" width="760" loading="lazy" alt="Night silhouette of Tugu Jogja and the Yogyakarta skyline" />
+</p>
+
+<p align="center"><a href="#top">Back to top ↑</a></p>
