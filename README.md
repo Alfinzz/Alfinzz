@@ -50,6 +50,7 @@ A hospital management web app with a REST API.<br />
 - **[KINDO](https://github.com/airlanggapradana/kindo)** — Worked on Firebase sign-in, Google account linking, and access controls for child screening records.
 - **[MoveWall AI](https://github.com/airlanggapradana/movewall_ai)** — Improved admin workflows, email notifications, and backend deployment for a computer vision telerehabilitation platform.
 - **[RABA](https://github.com/airlanggapradana/RABA)** — Improved ESP32 integration and app theming for an audio-based learning platform.
+- **[UploadXam](https://github.com/airlanggapradana/uploadxam)** — Built ReviewXam to generate summaries and practice questions from lecture PDFs.
 - **[LinkShrink](https://github.com/Alfinzz/linkshrink)** — Built a URL shortener with a teammate using React, Express, Prisma, and Neon PostgreSQL.
 - **[InsightMind](https://github.com/rizqhuldwi/insightmind_app)** — Added mood tracking, charts, and light and dark themes to a Flutter app.
 
